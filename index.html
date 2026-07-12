@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GENESUS | Generaciones Ancestrales</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Orbitron:wght@400;700;900&family=Quicksand:wght@300;500&display=swap" rel="stylesheet">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <canvas id="cosmos-canvas"></canvas>
+    <div class="scanlines"></div>
+    <div id="cursor-follower"></div>
+    <div id="cursor-dot"></div>
+
+    <div class="ticker" aria-live="polite">
+        <span class="ticker-item active">Bienvenido al programa GENESUS</span>
+        <span class="ticker-item">Haz clic sobre las tarjetas para ver su contenido</span>
+    </div>
+
+    <main class="single-screen">
+        <section class="cards-panel" aria-label="Generaciones disponibles">
+            <article class="gen-card" tabindex="0" role="button" data-title="Gen1" data-markdown="docs/gen1.md" data-accent="#00f3ff" data-text="Primer pulso del sistema. Aquí nace la primera capa de la experiencia, con una visión clara y luminosa.">
+                <div class="card-stars" aria-hidden="true"></div>
+                <div class="card-content">
+                    <h2 class="card-title">Gen1</h2>
+                </div>
+            </article>
+
+            <article class="gen-card" tabindex="0" role="button" data-title="Gen2" data-markdown="docs/gen2.md" data-accent="#bc13fe" data-text="Segunda etapa: el recorrido se vuelve más profundo, con más textura y una energía que conecta con la conciencia.">
+                <div class="card-stars" aria-hidden="true"></div>
+                <div class="card-content">
+                    <h2 class="card-title">Gen2</h2>
+                </div>
+            </article>
+
+            <article class="gen-card" tabindex="0" role="button" data-title="Gen3" data-markdown="docs/gen3.md" data-accent="#ff8f3f" data-text="Tercera generación. La interfaz se vuelve más inmersiva y prepara el camino para nuevas capas de interacción.">
+                <div class="card-stars" aria-hidden="true"></div>
+                <div class="card-content">
+                    <h2 class="card-title">Gen3</h2>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-box">
+            <button class="modal-close" type="button" aria-label="Cerrar modal">×</button>
+            <h3 id="modal-title">Título</h3>
+            <div id="modal-text" class="modal-body">Texto del modal.</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
